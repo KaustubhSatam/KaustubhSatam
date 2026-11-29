@@ -1,79 +1,98 @@
-# Hi there 👋, I'm Kaustubh Satam
+# Kaustubh Satam
 
-Senior Android Engineer with 10+ years of experience building scalable Android applications.
+### Senior Android Engineer | Android Tech Lead | Kotlin | Jetpack Compose | BLE/IoT
 
-I specialise in:
+Senior Android Engineer with **10+ years of experience** building and scaling production Android applications across enterprise mobility, connected devices and consumer products.
 
-- Kotlin
-- Jetpack Compose
-- Clean Architecture
-- MVVM
-- BLE / IoT
-- Enterprise Mobility
-- Coroutines & Flow
-- Android SDK
+I specialize in modern Android architecture, Kotlin development, Jetpack Compose, Bluetooth Low Energy (BLE/GATT), enterprise device management and application performance.
 
+I enjoy taking ownership of complex engineering challenges, establishing sustainable architecture standards, mentoring developers and delivering reliable production applications.
 
-  ## 🛠 Tech Stack
+📍 Mumbai, India | Open to relocation and international remote opportunities
 
-### Languages
-- Kotlin
-- Java
+## 🚀 Engineering Highlights
 
-### Android
-- Jetpack Compose
-- Android SDK
-- ViewModel
-- Navigation
-- Room
-- WorkManager
+- Reduced production crash rate by **30%** through Crashlytics monitoring, root-cause analysis, architectural improvements and lifecycle optimization.
+- Led module-by-module migration from Java to Kotlin.
+- Established MVVM, Clean Architecture and Dagger Hilt as team standards.
+- Developed multi-device BLE communication and real-time sensor visualizations using Jetpack Compose, Coroutines and Flow.
+- Resolved a Google Play 16 KB page-size compliance blocker by modernizing native dependencies.
+- Independently developed and published **Hanna Pool**, which achieved 500+ downloads.
+- Improved a Play Store application rating from 3.0 to 3.8 through bug fixes and UX improvements.
+- Mentored developers through technical coaching and code reviews.
 
-### Architecture
-- MVVM
-- MVI
-- Clean Architecture
-- Modular Architecture
+## 🛠️ Technical Expertise
 
-### Dependency Injection
-- Hilt
-- Dagger
+| Category | Technologies |
+|---|---|
+| Languages | Kotlin, Java |
+| UI | Jetpack Compose, Android Views, Material Design |
+| Architecture | MVVM, MVI, Clean Architecture, Multi-module |
+| Concurrency | Coroutines, Flow, StateFlow, SharedFlow, RxJava |
+| Dependency Injection | Dagger, Hilt |
+| Database | Room, SQLite, DataStore |
+| Networking | Retrofit, OkHttp, REST APIs, GraphQL |
+| Connectivity | Bluetooth LE, GATT, Multi-device BLE |
+| Enterprise | EMM, MDM, Device Policy Manager, Kiosk Mode |
+| Security | Certificate Pinning, Application Security |
+| Testing | JUnit, Mockito, Espresso |
+| Monitoring | Firebase Crashlytics, Firebase Analytics |
+| CI/CD | GitLab CI/CD, Gradle |
 
-### Networking
-- Retrofit
-- OkHttp
-- GraphQL
+## 📌 Selected Engineering Projects
 
-### Bluetooth
-- BLE
-- GATT
-- IoT
+### 1. Hanna Lab — BLE & IoT
 
-- ## 🚀 Featured Projects
+**Kotlin | BLE/GATT | Jetpack Compose | Coroutines | Flow**
 
-### Android BLE Lab
-Production-quality BLE communication sample.
+- Multi-device Bluetooth communication.
+- Real-time sensor data streaming.
+- Live data visualization.
+- Reactive UI updates using Kotlin Flow.
 
-### Compose Architecture Template
-Modern Android architecture using MVVM + Clean Architecture.
+### 2. Fusion EMM Agent — Enterprise Mobility
 
-### Offline First App
-Room + Repository + Sync Engine.
+**Kotlin | Java | Android Device Policy Manager**
 
-### Enterprise Mobility Sample
-Kiosk Mode + Device Policy Manager.
+- Enterprise device management.
+- Kiosk mode implementation.
+- Geofencing and location services.
+- Remote device control.
 
-## 🌱 Current Focus
+### 3. Hanna Pool — Published Android Application
 
-- 🤖 Exploring AI, LLMs, and AI-assisted application development
-- 🧩 Strengthening Data Structures & Algorithms for technical interviews
-- 📱 Building scalable Android applications with modern architecture
-- ⚡ Learning Kotlin Multiplatform (KMP)
-- 🚀 Continuous improvement in Android performance and system design
+**Kotlin | WebView | Firebase Cloud Messaging**
 
-  ## 📫 Connect with me
+- WebView client for Hanna Cloud pool-controller dashboard.
+- Firebase push notifications.
+- Alerts for readings outside user-defined limits.
+- 500+ downloads on Google Play.
 
-LinkedIn:
-https://linkedin.com/in/kaustubhcsatam
+### 4. IFLI Sales Mobility — Offline-First Android
 
-Email:
-kaustubhsatam@hotmail.com
+**Kotlin | Java | Retrofit | Room**
+
+- Insurance sales application.
+- Agent onboarding.
+- Policy calculations.
+- Offline-to-online data synchronization.
+
+## 🧠 Engineering Interests
+
+- Scalable Android Architecture
+- Mobile Application System Design
+- Kotlin and Modern Android Development
+- BLE and IoT Engineering
+- Android Performance and Reliability
+- Enterprise Mobility Solutions
+- Technical Leadership and Mentoring
+
+## 🤝 Let's Connect
+
+- LinkedIn: [Kaustubh Satam](https://linkedin.com/in/kaustubhcsatam)
+- GitHub: [KaustubhSatam](https://github.com/KaustubhSatam)
+- Email: kaustubhsatam@hotmail.com
+
+---
+
+*Building reliable Android applications through thoughtful architecture, strong engineering practices and continuous improvement.*
