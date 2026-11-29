@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Kaustubh Satam
 
-Senior Android Engineer with 9+ years of experience building scalable Android applications.
+Senior Android Engineer with 10+ years of experience building scalable Android applications.
 
 I specialise in:
 
